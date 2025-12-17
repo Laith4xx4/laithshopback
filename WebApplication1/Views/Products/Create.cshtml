@@ -1,0 +1,83 @@
+@model WebApplication1.ViewModels.ProductViewModel
+
+@{
+    ViewData["Title"] = "إضافة منتج جديد";
+}
+
+<h2>إضافة منتج جديد</h2>
+
+<form asp-action="Create" enctype="multipart/form-data">
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="Price" class="control-label"></label>
+                <input asp-for="Price" class="form-control" type="number" step="0.01" />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="form-group">
+                <label asp-for="DiscountPrice" class="control-label"></label>
+                <input asp-for="DiscountPrice" class="form-control" type="number" step="0.01" />
+                <span asp-validation-for="DiscountPrice" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="StockQuantity" class="control-label"></label>
+                <input asp-for="StockQuantity" class="form-control" />
+                <span asp-validation-for="StockQuantity" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="CategoryId" class="control-label"></label>
+                <select asp-for="CategoryId" class="form-control" 
+                        asp-items="@(new SelectList(ViewBag.Categories, "CategoryId", "Name"))">
+                    <option value="">اختر الفئة</option>
+                </select>
+                <span asp-validation-for="CategoryId" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                <label asp-for="MainImageFile" class="control-label"></label>
+                <input asp-for="MainImageFile" class="form-control" type="file" accept="image/*" />
+                <span asp-validation-for="MainImageFile" class="text-danger"></span>
+                <small class="form-text text-muted">الصورة الرئيسية للمنتج</small>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="form-group">
+                <label asp-for="GalleryImageFiles" class="control-label"></label>
+                <input asp-for="GalleryImageFiles" class="form-control" type="file" multiple accept="image/*" />
+                <span asp-validation-for="GalleryImageFiles" class="text-danger"></span>
+                <small class="form-text text-muted">يمكن اختيار أكثر من صورة للمعرض</small>
+            </div>
+        </div>
+    </div>
+    
+    <div class="form-group">
+        <button type="submit" class="btn btn-primary">إضافة المنتج</button>
+        <a asp-action="Index" class="btn btn-secondary">العودة للقائمة</a>
+    </div>
+</form>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

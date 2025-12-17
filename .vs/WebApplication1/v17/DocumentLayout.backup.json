@@ -1,0 +1,619 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\viewmodels\\orderdetailcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\viewmodels\\orderdetailcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\productimagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\productimagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\services\\productimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\services\\productimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\migrations\\20251101225826_e4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\migrations\\20251101225826_e4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\userprofilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\userprofilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\viewmodels\\paymentcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\viewmodels\\paymentcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\viewmodels\\ordercreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\viewmodels\\ordercreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\viewmodels\\userprofilecreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\viewmodels\\userprofilecreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\wwwroot\\uploads\\products\\gallery\\f739b342-27dc-4400-8c78-0c16fd443935_15959ef7794c93284e556c7eaf57d723.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\wwwroot\\uploads\\products\\gallery\\f739b342-27dc-4400-8c78-0c16fd443935_15959ef7794c93284e556c7eaf57d723.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\wwwroot\\uploads\\products\\gallery\\682c872b-0657-43c4-809a-2845f9fd4c66_\u0647\u0627\u062A\u0641.jpeg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\wwwroot\\uploads\\products\\gallery\\682c872b-0657-43c4-809a-2845f9fd4c66_\u0647\u0627\u062A\u0641.jpeg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\migrations\\20251028221700_l8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\migrations\\20251028221700_l8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\migrations\\20251028032121_l3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\migrations\\20251028032121_l3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\services\\iproductimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\services\\iproductimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\services\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\services\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\migrations\\20251027235230_l1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\migrations\\20251027235230_l1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|c:\\users\\user\\downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\webapplication1\\migrations\\20251028000526_l2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CACC47-A06F-4892-BA2A-5C091BAC7F96}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\migrations\\20251028000526_l2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\Product.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T17:49:39.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T17:49:27.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Services\\FileService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\FileService.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Services\\FileService.cs",
+              "RelativeToolTip": "WebApplication1\\Services\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:18:27.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductImageService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Services\\ProductImageService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\ProductImageService.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Services\\ProductImageService.cs",
+              "RelativeToolTip": "WebApplication1\\Services\\ProductImageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:18:34.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ReviewsController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:56:21.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:01:22.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\Cart.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:32:08.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:59:01.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductImagesController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\ProductImagesController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ProductImagesController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\ProductImagesController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ProductImagesController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAmwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:57:04.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T17:27:22.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApplication1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T18:24:42.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ViewModels\\ProductViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\ProductViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\ViewModels\\ProductViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T17:49:58.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:53:39.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T16:56:01.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderDetailCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\OrderDetailCreateViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ViewModels\\OrderDetailCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\OrderDetailCreateViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\ViewModels\\OrderDetailCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:18:24.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:25:36.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251101225826_e4.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251101225826_e4.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Migrations\\20251101225826_e4.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251101225826_e4.cs",
+              "RelativeToolTip": "WebApplication1\\Migrations\\20251101225826_e4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:58:27.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\Review.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:34:22.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserProfilesController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\UserProfilesController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\UserProfilesController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\UserProfilesController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\UserProfilesController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:55:41.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\User.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:28:42.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserProfileCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\UserProfileCreateViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ViewModels\\UserProfileCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\UserProfileCreateViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\ViewModels\\UserProfileCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:18:16.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\OrderCreateViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ViewModels\\OrderCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\OrderCreateViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\ViewModels\\OrderCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:18:40.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\PaymentCreateViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ViewModels\\PaymentCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\ViewModels\\PaymentCreateViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\ViewModels\\PaymentCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T13:18:56.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAUwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T10:48:49.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:33:30.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "682c872b-0657-43c4-809a-2845f9fd4c66_\u0647\u0627\u062A\u0641.jpeg",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\wwwroot\\uploads\\products\\gallery\\682c872b-0657-43c4-809a-2845f9fd4c66_\u0647\u0627\u062A\u0641.jpeg",
+              "RelativeDocumentMoniker": "WebApplication1\\wwwroot\\uploads\\products\\gallery\\682c872b-0657-43c4-809a-2845f9fd4c66_\u0647\u0627\u062A\u0641.jpeg",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\wwwroot\\uploads\\products\\gallery\\682c872b-0657-43c4-809a-2845f9fd4c66_\u0647\u0627\u062A\u0641.jpeg",
+              "RelativeToolTip": "WebApplication1\\wwwroot\\uploads\\products\\gallery\\682c872b-0657-43c4-809a-2845f9fd4c66_\u0647\u0627\u062A\u0641.jpeg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-29T21:15:24.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "f739b342-27dc-4400-8c78-0c16fd443935_15959ef7794c93284e556c7eaf57d723.jpg",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\wwwroot\\uploads\\products\\gallery\\f739b342-27dc-4400-8c78-0c16fd443935_15959ef7794c93284e556c7eaf57d723.jpg",
+              "RelativeDocumentMoniker": "WebApplication1\\wwwroot\\uploads\\products\\gallery\\f739b342-27dc-4400-8c78-0c16fd443935_15959ef7794c93284e556c7eaf57d723.jpg",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\wwwroot\\uploads\\products\\gallery\\f739b342-27dc-4400-8c78-0c16fd443935_15959ef7794c93284e556c7eaf57d723.jpg",
+              "RelativeToolTip": "WebApplication1\\wwwroot\\uploads\\products\\gallery\\f739b342-27dc-4400-8c78-0c16fd443935_15959ef7794c93284e556c7eaf57d723.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-11-01T11:47:39.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251028221700_l8.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251028221700_l8.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Migrations\\20251028221700_l8.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251028221700_l8.cs",
+              "RelativeToolTip": "WebApplication1\\Migrations\\20251028221700_l8.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:17:01.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IProductImageService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Services\\IProductImageService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\IProductImageService.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Services\\IProductImageService.cs",
+              "RelativeToolTip": "WebApplication1\\Services\\IProductImageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:18:32.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Services\\IFileService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\IFileService.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Services\\IFileService.cs",
+              "RelativeToolTip": "WebApplication1\\Services\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:18:30.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20251028032121_l3.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251028032121_l3.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Migrations\\20251028032121_l3.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251028032121_l3.cs",
+              "RelativeToolTip": "WebApplication1\\Migrations\\20251028032121_l3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T03:21:22.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T00:20:07.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20251028000526_l2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251028000526_l2.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Migrations\\20251028000526_l2.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251028000526_l2.cs",
+              "RelativeToolTip": "WebApplication1\\Migrations\\20251028000526_l2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:05:26.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "OrderDetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\OrderDetailsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\OrderDetailsController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\OrderDetailsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\OrderDetailsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:59:44.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20251027235230_l1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251027235230_l1.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Migrations\\20251027235230_l1.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Migrations\\20251027235230_l1.cs",
+              "RelativeToolTip": "WebApplication1\\Migrations\\20251027235230_l1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:52:32.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\coderz-learn-hub-main (2)\\coderz20\\flluter\\backshopflutter\\WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:53:36.838Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
